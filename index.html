@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Crumbs Bakery, 100 Feet Road, Karaikudi. Cakes, pastries, brownies, cookies and freshly baked treats.">
+  <meta name="theme-color" content="#4b3027">
+  <title>Sweet Crumbs | Freshly Baked Happiness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">A little sweetness makes every day better ✦ Visit us in Karaikudi</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Sweet Crumbs home">
+      <span class="brand-icon">SC</span>
+      <span class="brand-name">Sweet Crumbs<small>BAKERY & TREATS</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="https://wa.me/919786456710?text=Hi%20Sweet%20Crumbs!%20Please%20share%20your%20menu." target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BAKED WITH LOVE IN KARAIKUDI</p>
+        <h1>Happiness is<br><em>freshly baked.</em></h1>
+        <p class="hero-description">From celebration cakes to little everyday treats, discover something delicious to make your day sweeter.</p>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#menu">Explore our menu <span>→</span></a>
+          <a class="simple-link" href="#contact">Find our bakery</a>
+        </div>
+        <p class="hero-footnote">✦ Made for moments worth savouring</p>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85" alt="Beautiful celebration cake">
+        <div class="round-seal">BAKE<br>HAPPY<br>✦</div>
+        <span class="photo-caption">A sweet moment, made fresh.</span>
+      </div>
+    </section>
+
+    <div class="highlights"><span>✦ Celebration cakes</span><span>✦ Fresh treats</span><span>✦ Sweet little moments</span><span>✦ Made to order</span></div>
+
+    <section class="about section" id="about">
+      <div class="about-photo">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Freshly baked bread">
+        <span class="photo-label">A taste of joy</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A WARM WELCOME</p>
+        <h2>Good days begin<br>with <em>good things.</em></h2>
+        <p>Welcome to Sweet Crumbs — your neighbourhood stop for delightful bakes and feel-good treats. Whether you are celebrating a milestone or simply craving something sweet, find a little joy in every visit.</p>
+        <a class="simple-link" href="#menu">Discover the menu ↗</a>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p><h2>Explore our <em>menu.</em></h2></div>
+        <p>From rich and chocolatey to light and savoury, choose your favourite.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button class="filter active" data-filter="all">All treats</button>
+        <button class="filter" data-filter="sweet">Sweet treats</button>
+        <button class="filter" data-filter="savoury">Savoury</button>
+        <button class="filter" data-filter="drinks">Drinks</button>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-kind="sweet"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Celebration cake"><div class="product-info"><small>MADE FOR YOUR MOMENTS</small><h3>Celebration Cake</h3><p>Birthday, anniversary & custom designs.</p><div class="product-bottom"><strong>₹599 onwards</strong><button class="order-button" data-product="Celebration Cake">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="sweet"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Pastry dessert"><div class="product-info"><small>A CLASSIC FAVOURITE</small><h3>Pastries</h3><p>Chocolate, black forest & red velvet.</p><div class="product-bottom"><strong>₹80 onwards</strong><button class="order-button" data-product="Pastries">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="sweet"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes"><div class="product-info"><small>LITTLE BITES OF JOY</small><h3>Cupcakes</h3><p>Vanilla, chocolate & strawberry.</p><div class="product-bottom"><strong>₹60 onwards</strong><button class="order-button" data-product="Cupcakes">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="sweet"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="Chocolate brownies"><div class="product-info"><small>RICH & FUDGY</small><h3>Brownies</h3><p>Classic chocolate & walnut brownies.</p><div class="product-bottom"><strong>₹90 onwards</strong><button class="order-button" data-product="Brownies">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="sweet"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80" alt="Fresh cookies"><div class="product-info"><small>CRUNCHY COMFORT</small><h3>Cookies</h3><p>Chocolate chip, butter & almond.</p><div class="product-bottom"><strong>₹100 onwards</strong><button class="order-button" data-product="Cookies">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="sweet"><img src="https://images.unsplash.com/photo-1551024506-0bcf1a?auto=format&fit=crop&w=700&q=80" alt="Donuts"><div class="product-info"><small>A SWEET LITTLE TREAT</small><h3>Donuts</h3><p>Chocolate glazed & filled donuts.</p><div class="product-bottom"><strong>₹60 onwards</strong><button class="order-button" data-product="Donuts">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="savoury"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484e5?auto=format&fit=crop&w=700&q=80" alt="Fresh bread"><div class="product-info"><small>FRESH FROM THE OVEN</small><h3>Breads & Buns</h3><p>Soft loaves, buns & rolls.</p><div class="product-bottom"><strong>₹50 onwards</strong><button class="order-button" data-product="Breads and Buns">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="savoury"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Savoury baked snack"><div class="product-info"><small>SAVOURY CRAVINGS</small><h3>Puffs & Snacks</h3><p>Veg puffs, rolls & sandwiches.</p><div class="product-bottom"><strong>₹25 onwards</strong><button class="order-button" data-product="Puffs and Snacks">Order ↗</button></div></div></article>
+        <article class="product-card" data-kind="drinks"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80" alt="Chocolate milkshake"><div class="product-info"><small>TAKE A LITTLE BREAK</small><h3>Beverages</h3><p>Milkshakes, cold coffee & juices.</p><div class="product-bottom"><strong>₹80 onwards</strong><button class="order-button" data-product="Beverages">Order ↗</button></div></div></article>
+      </div>
+      <p class="price-note">Menu and prices shown are sample estimates for website setup. Please confirm actual availability and prices with the bakery.</p>
+    </section>
+
+    <section class="feature-banner">
+      <div><p class="eyebrow">MADE FOR YOUR SPECIAL DAYS</p><h2>A cake for every<br><em>kind of celebration.</em></h2><p>Tell us what you are celebrating. Let’s make it sweeter.</p><a class="button button-light" href="https://wa.me/919786456710?text=Hi%20Sweet%20Crumbs!%20I%27d%20like%20to%20enquire%20about%20a%20custom%20cake." target="_blank" rel="noopener">Enquire about custom cakes ↗</a></div>
+      <img src="https://images.unsplash.com/photo-1557979619-445218f326b9?auto=format&fit=crop&w=1000&q=85" alt="Beautiful decorated cake for a celebration">
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">A FEAST FOR THE EYES</p><h2>Fresh from our <em>world.</em></h2></div><p>Take a peek at the sweet things that make every day special.</p></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=85" alt="Bakery dessert">
+        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=800&q=85" alt="Cupcakes">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=85" alt="Chocolate brownie">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85" alt="Fresh pastries">
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">COME SAY HELLO</p><h2>Something sweet<br>is <em>waiting for you.</em></h2><p>Drop by our bakery or get in touch to ask about today's treats and custom cake orders.</p>
+        <div class="contact-details">
+          <div><span class="detail-icon">⌖</span><p><b>Visit us</b><br>100 Feet Road, Karaikudi,<br>Tamil Nadu, India</p></div>
+          <div><span class="detail-icon">☎</span><p><b>Call us</b><br><a href="tel:+919786456710">+91 97864 56710</a></p></div>
+        </div>
+        <div class="contact-actions"><a class="button button-dark" href="https://wa.me/919786456710?text=Hi%20Sweet%20Crumbs!%20I%20have%20an%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a class="simple-link" href="https://www.google.com/maps/search/?api=1&query=Sweet+Crumbs+100+Feet+Road+Karaikudi" target="_blank" rel="noopener">Get directions ↗</a></div>
+      </div>
+      <div class="contact-card"><div class="contact-card-inner"><span class="brand-icon">SC</span><h3>Sweet Crumbs</h3><p>BAKERY & TREATS</p><div class="little-line"></div><p>100 Feet Road<br>Karaikudi, Tamil Nadu</p><a href="tel:+919786456710">+91 97864 56710</a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="footer-brand" href="#home">Sweet Crumbs<span> ✦ </span></a><p>Freshly baked happiness, one bite at a time.</p><small>© <span id="year"></span> Sweet Crumbs. All rights reserved.</small></footer>
+  <a class="floating-whatsapp" href="https://wa.me/919786456710?text=Hi%20Sweet%20Crumbs!" target="_blank" rel="noopener" aria-label="Chat with Sweet Crumbs on WhatsApp">☏</a>
+  <script src="script.js"></script>
+</body>
+</html>
